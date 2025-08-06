@@ -24,10 +24,10 @@ NAME = 'kfp'
 # accordingly.
 REQUIRES = [
     'absl-py>=0.9,<2',
-    'PyYAML>=5.3,<7',
+    'PyYAML>=6.0',
     # Pin google-api-core version for the bug fixing in 1.31.5
     # https://github.com/googleapis/python-api-core/releases/tag/v1.31.5
-    'google-api-core>=1.31.5,<3.0.0dev,!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.0',
+    'google-api-core>=2.25',
     # `Blob.from_string` was introduced in google-cloud-storage 1.20.0
     # https://github.com/googleapis/python-storage/blob/master/CHANGELOG.md#1200
     'google-cloud-storage>=1.20.0,<3',
@@ -36,8 +36,8 @@ REQUIRES = [
     # https://github.com/googleapis/google-api-python-client/issues/1225#issuecomment-791058235
     'google-api-python-client>=1.7.8,<2',
     'google-auth>=1.6.1,<3',
-    'requests-toolbelt>=0.8.0,<1',
-    'cloudpickle>=2.0.0,<3',
+    'requests-toolbelt==0.10.1',
+    'cloudpickle>=3',
     # Update the upper version whenever a new major version of the
     # kfp-server-api package is released.
     # Update the lower version when kfp sdk depends on new apis/fields in
@@ -50,9 +50,9 @@ REQUIRES = [
     'Deprecated>=1.2.7,<2',
     'strip-hints>=0.1.8,<1',
     'docstring-parser>=0.7.3,<1',
-    'kfp-pipeline-spec>=0.1.16,<0.2.0',
+    'kfp-pipeline-spec>=0.2.2',
     'fire>=0.3.1,<1',
-    'protobuf>=3.13.0,<4',
+    'protobuf~=4.21.12',
     'uritemplate>=3.0.1,<4',
     # pin to avoid break in requests-toolbelt due to https://github.com/psf/requests/commit/2ad18e0e10e7d7ecd5384c378f25ec8821a10a29
     'urllib3<2',

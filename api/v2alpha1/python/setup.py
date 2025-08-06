@@ -86,7 +86,7 @@ setuptools.setup(
     url="https://github.com/kubeflow/pipelines",
     packages=setuptools.find_namespace_packages(include=['kfp.*']),
     python_requires=">=3.5.3",
-    install_requires=["protobuf>=3.13.0,<4"],
+    install_requires=["protobuf~=4.21.12"],
     include_package_data=True,
     license="Apache 2.0",
 )
